@@ -1,5 +1,11 @@
 # doc-to-slides
 
+[![npm](https://img.shields.io/npm/v/doc-to-slides)](https://www.npmjs.com/package/doc-to-slides)
+[![CI](https://github.com/Joel-Joseph-George/doc-to-slides/actions/workflows/ci.yml/badge.svg)](https://github.com/Joel-Joseph-George/doc-to-slides/actions/workflows/ci.yml)
+[![MIT licence](https://img.shields.io/npm/l/doc-to-slides)](LICENSE)
+
+![A Word section with the four sentences TextRank picked highlighted, next to the slide doc-to-slides made from it: the same four points as bullets, with the section's chart beside them](https://raw.githubusercontent.com/Joel-Joseph-George/doc-to-slides/main/docs/before-after.png)
+
 Turn a Word document into slides. Each section becomes a slide, its key points are picked by [TextRank](https://aclanthology.org/W04-3252/), and you get either an outline to edit or a finished `.pptx`.
 
 - **No AI and no server.** It's plain arithmetic over the document's own sentences, so it is free, private and the same every time. Nothing is sent anywhere.

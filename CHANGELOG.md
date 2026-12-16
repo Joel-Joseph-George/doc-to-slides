@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- README: a before/after picture (made from the package's real output) and badges. No code changes.
+
 ## 0.1.0
 
 First release.

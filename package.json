@@ -1,6 +1,6 @@
 {
   "name": "doc-to-slides",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Turn a Word document into slides: key points picked by TextRank, then an editable outline or a finished .pptx. No AI, no server; works in the browser and in Node.",
   "license": "MIT",
   "type": "module",
